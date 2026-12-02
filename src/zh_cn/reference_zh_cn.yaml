@@ -3598,7 +3598,7 @@ paths:
           type: string
           description: >-
             <span style="color:#FF5000;">已弃用</span>。此字段已弃用，将于
-            2027年1月10日移除<br>
+            2027年1月12日移除<br>
             收款人名称。
           deprecated: true
         - name: beneficiary_entity_type
@@ -4129,7 +4129,7 @@ paths:
           type: string
           description: >-
             <span style="color:#FF5000;">已弃用</span>。此字段已弃用，将于
-            2027年1月10日移除<br>
+            2027年1月12日移除<br>
             收款人昵称。
           deprecated: true
         - name: bank_account_holder_name
@@ -4155,7 +4155,7 @@ paths:
           type: string
           description: >-
             <span style="color:#FF5000;">已弃用</span>。此字段已弃用，将于
-            2026年11月26日移除<br>
+            2026年12月8日移除<br>
             收款人的电子邮件地址。
           deprecated: true
         - name: beneficiary_address
@@ -4353,7 +4353,7 @@ paths:
           type: string
           description: >-
             <span style="color:#FF5000;">已弃用</span>。此字段已弃用，将于
-            2026年11月26日移除<br>
+            2026年12月8日移除<br>
             收款人业务性质。
           deprecated: true
         - name: company_website
@@ -4799,7 +4799,7 @@ paths:
           type: string
           description: >-
             <span style="color:#FF5000;">已弃用</span>。此字段已弃用，将于
-            2027年1月10日移除<br>
+            2027年1月12日移除<br>
             收款人昵称。
           deprecated: true
         - name: bank_account_holder_name
@@ -4825,7 +4825,7 @@ paths:
           type: string
           description: >-
             <span style="color:#FF5000;">已弃用</span>。此字段已弃用，将于
-            2026年11月26日移除<br>
+            2026年12月8日移除<br>
             电子邮件地址
           deprecated: true
         - name: beneficiary_address
@@ -5022,7 +5022,7 @@ paths:
           type: string
           description: >-
             <span style="color:#FF5000;">已弃用</span>。此字段已弃用，将于
-            2026年11月26日移除<br>
+            2026年12月8日移除<br>
             收款人业务性质。
           deprecated: true
         - name: company_website
@@ -9814,7 +9814,7 @@ paths:
           type: string
           description: >-
             <span style="color:#FF5000;">已弃用</span>。此字段已弃用，将于
-            2026年11月26日移除<br>
+            2026年12月8日移除<br>
             最终收款人的名称（如果不同）。
           deprecated: true
         - name: purpose_code
@@ -10814,7 +10814,7 @@ paths:
           type: string
           description: >-
             <span style="color:#FF5000;">已弃用</span>。此字段已弃用，将于
-            2026年11月26日移除<br>
+            2026年12月8日移除<br>
             最终收款人的名称（如果不同）。
           deprecated: true
         - name: purpose_code
@@ -12693,7 +12693,7 @@ paths:
           type: string
           description: >-
             <span style="color:#FF5000;">已弃用</span>。此字段已弃用，将于
-            2026年11月26日移除<br>
+            2026年12月8日移除<br>
             最终收款人的名称（如果不同）。
           deprecated: true
         - name: purpose_code
