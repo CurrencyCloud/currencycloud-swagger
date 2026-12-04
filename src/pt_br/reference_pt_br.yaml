@@ -3603,7 +3603,7 @@ paths:
           type: string
           description: >-
             <span style="color:#FF5000;">OBSOLETO</span>. Este campo está
-            obsoleto e será removido em 10 de janeiro de 2027.<br>
+            obsoleto e será removido em 12 de janeiro de 2027.<br>
             Nome do beneficiário.
           deprecated: true
         - name: "beneficiary_entity_type"
@@ -4138,7 +4138,7 @@ paths:
           type: string
           description: >-
             <span style="color:#FF5000;">OBSOLETO</span>. Este campo está
-            obsoleto e será removido em 10 de janeiro de 2027.<br>
+            obsoleto e será removido em 12 de janeiro de 2027.<br>
             Um apelido para o beneficiário.
           deprecated: true
         - name: "bank_account_holder_name"
@@ -4164,7 +4164,7 @@ paths:
           type: string
           description: >-
             <span style="color:#FF5000;">OBSOLETO</span>. Este campo está
-            obsoleto e será removido em 26 de novembro de 2026.<br>
+            obsoleto e será removido em 8 de dezembro de 2026.<br>
             Endereço de e-mail do beneficiário.
           deprecated: true
         - name: "beneficiary_address"
@@ -4362,7 +4362,7 @@ paths:
           type: string
           description: >-
             <span style="color:#FF5000;">OBSOLETO</span>. Este campo está
-            obsoleto e será removido em 26 de novembro de 2026.<br>
+            obsoleto e será removido em 8 de dezembro de 2026.<br>
             Natureza do negócio do beneficiário.
           deprecated: true
         - name: "company_website"
@@ -4807,7 +4807,7 @@ paths:
           type: string
           description: >-
             <span style="color:#FF5000;">OBSOLETO</span>. Este campo está
-            obsoleto e será removido em 10 de janeiro de 2027.<br>
+            obsoleto e será removido em 12 de janeiro de 2027.<br>
             Um apelido para o beneficiário.
           deprecated: true
         - name: "bank_account_holder_name"
@@ -4833,7 +4833,7 @@ paths:
           type: string
           description: >-
             <span style="color:#FF5000;">OBSOLETO</span>. Este campo está
-            obsoleto e será removido em 26 de novembro de 2026.<br>
+            obsoleto e será removido em 8 de dezembro de 2026.<br>
             Endereço de e-mail
           deprecated: true
         - name: "beneficiary_address"
@@ -5030,7 +5030,7 @@ paths:
           type: string
           description: >-
             <span style="color:#FF5000;">OBSOLETO</span>. Este campo está
-            obsoleto e será removido em 26 de novembro de 2026.<br>
+            obsoleto e será removido em 8 de dezembro de 2026.<br>
             Natureza do negócio do beneficiário.
           deprecated: true
         - name: "company_website"
@@ -9829,7 +9829,7 @@ paths:
           type: string
           description: >-
             <span style="color:#FF5000;">OBSOLETO</span>. Este campo está
-            obsoleto e será removido em 26 de novembro de 2026.<br>
+            obsoleto e será removido em 8 de dezembro de 2026.<br>
             O nome do beneficiário final, se for diferente.
           deprecated: true
         - name: "purpose_code"
@@ -10838,7 +10838,7 @@ paths:
           type: string
           description: >-
             <span style="color:#FF5000;">OBSOLETO</span>. Este campo está
-            obsoleto e será removido em 26 de novembro de 2026.<br>
+            obsoleto e será removido em 8 de dezembro de 2026.<br>
             O nome do beneficiário final, se for diferente.
           deprecated: true
         - name: "purpose_code"
@@ -12845,7 +12845,7 @@ paths:
           type: string
           description: >-
             <span style="color:#FF5000;">OBSOLETO</span>. Este campo está
-            obsoleto e será removido em 26 de novembro de 2026.<br>
+            obsoleto e será removido em 8 de dezembro de 2026.<br>
             O nome do beneficiário final, se for diferente.
           deprecated: true
         - name: "purpose_code"

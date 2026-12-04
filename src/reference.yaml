@@ -3656,7 +3656,7 @@ paths:
       description: >-
         <p style="border-width:3px; border-style:solid; border-color:#FF5000; padding: 1em;">
         Deprecation Notice: Request field <strong>name</strong> is deprecated and should no longer be used.
-        It will be removed on 10 January 2027.<br></p><br>
+        It will be removed on 12 January 2027.<br></p><br>
         Returns beneficiaries attached to the account or any sub-account owned by
         the authenticated user.
       operationId: FindBeneficiariesPost
@@ -3769,7 +3769,7 @@ paths:
           type: string
           description: >-
             <span style="color:#FF5000;">DEPRECATED</span>. This field is
-            deprecated and will be removed on 10 January 2027.<br>
+            deprecated and will be removed on 12 January 2027.<br>
             A nickname for the beneficiary.
           deprecated: true
           pattern: \S+
@@ -4314,8 +4314,8 @@ paths:
       description: >-
         <div style="border-width:3px; border-style:solid; border-color:#FF5000; padding: 1em;">
         Deprecation Notice: Request fields <strong>email, business_nature</strong> and <strong>name</strong> are deprecated and should no longer be used.<br><br>
-        <ul><li>email and business_nature will be removed on 26 November 2026</li>
-        <li>name will be removed on 10 January 2027</li></ul></div><br>
+        <ul><li>email and business_nature will be removed on 8 December 2026</li>
+        <li>name will be removed on 12 January 2027</li></ul></div><br>
         Updates an existing beneficiary. Returns the updated
         beneficiary entity on success. <br>
         Please note that it's not possible to change a beneficiary's entity type (company or individual)
@@ -4344,7 +4344,7 @@ paths:
           type: string
           description: >-
             <span style="color:#FF5000;">DEPRECATED</span>. This field is
-            deprecated and will be removed on 10 January 2027.<br>
+            deprecated and will be removed on 12 January 2027.<br>
             A nickname for the beneficiary.
           deprecated: true
           pattern: \S+
@@ -4381,7 +4381,7 @@ paths:
           type: string
           description: >-
             <span style="color:#FF5000;">DEPRECATED</span>. This field is
-            deprecated and will be removed on 26 November 2026.<br>
+            deprecated and will be removed on 8 December 2026.<br>
             Beneficiary's email address.
           deprecated: true
           pattern: ^[\w\.\_\%\-\+]+@([\w-]+\.)+\w{2,}+$
@@ -4620,7 +4620,7 @@ paths:
           type: string
           description: >-
             <span style="color:#FF5000;">DEPRECATED</span>. This field is
-            deprecated and will be removed on 26 November 2026.<br>
+            deprecated and will be removed on 8 December 2026.<br>
             Beneficiary nature of business.
           deprecated: true
           maxLength: 255
@@ -5067,8 +5067,8 @@ paths:
       description: >-
         <div style="border-width:3px; border-style:solid; border-color:#FF5000; padding: 1em;">
         Deprecation Notice: Request fields <strong>email, business_nature</strong> and <strong>name</strong> are deprecated and should no longer be used.<br><br>
-        <ul><li>email and business_nature will be removed on 26 November 2026</li>
-        <li>name will be removed on 10 January 2027</li></ul></div><br>
+        <ul><li>email and business_nature will be removed on 8 December 2026</li>
+        <li>name will be removed on 12 January 2027</li></ul></div><br>
         Creates a new beneficiary. Returns the new beneficiary entity on success.
       operationId: CreateBeneficiary
       consumes:
@@ -5088,7 +5088,7 @@ paths:
           type: string
           description: >-
             <span style="color:#FF5000;">DEPRECATED</span>. This field is
-            deprecated and will be removed on 10 January 2027.<br>
+            deprecated and will be removed on 12 January 2027.<br>
             A nickname for the beneficiary.
           deprecated: true
           pattern: \S+
@@ -5125,7 +5125,7 @@ paths:
           type: string
           description: >-
             <span style="color:#FF5000;">DEPRECATED</span>. This field is
-            deprecated and will be removed on 26 November 2026.<br>
+            deprecated and will be removed on 8 December 2026.<br>
             Email address
           deprecated: true
           pattern: ^[\w\.\_\%\-\+]+@([\w-]+\.)+\w{2,}+$
@@ -5366,7 +5366,7 @@ paths:
           type: string
           description: >-
             <span style="color:#FF5000;">DEPRECATED</span>. This field is
-            deprecated and will be removed on 26 November 2026.<br>
+            deprecated and will be removed on 8 December 2026.<br>
             Beneficiary nature of business.
           deprecated: true
           maxLength: 255
@@ -10328,7 +10328,7 @@ paths:
       description: >-
         <p style="border-width:3px; border-style:solid; border-color:#FF5000; padding: 1em;">
         Deprecation Notice: Request field <strong>ultimate_beneficiary_name</strong> is deprecated and should no longer be used.
-        It will be removed on 26 November 2026<br></p><br>
+        It will be removed on 8 December 2026<br></p><br>
 
         Submits a payment. On success, returns the new payment record. Use the <a href="/api-reference/#get-payer-requirements">Get Payer Requirements</a> endpoint to find out what payer information needs to be provided.<br><br> Clients who are implementing Strong Customer Authentication (SCA) for payments should refer to our <a href="../guides/integration-guides/sca_sponsored_api_payments">integration guide</a>.
       operationId: CreatePayment
@@ -10544,7 +10544,7 @@ paths:
           type: string
           description: >-
             <span style="color:#FF5000;">DEPRECATED</span>. This field is
-            deprecated and will be removed on 26 November 2026.<br>
+            deprecated and will be removed on 8 December 2026.<br>
             The name of the ultimate beneficiary if different.
           deprecated: true
           minLength: 1
@@ -11441,7 +11441,7 @@ paths:
       description: >-
         <p style="border-width:3px; border-style:solid; border-color:#FF5000; padding: 1em;">
         Deprecation Notice: Request field <strong>ultimate_beneficiary_name</strong> is deprecated and should no longer be used.
-        It will be removed on 26 November 2026<br></p><br>
+        It will be removed on 8 December 2026<br></p><br>
         'Updates a payment. On success, returns the updated payment entity.'
       operationId: UpdatePayment
       consumes:
@@ -11642,7 +11642,7 @@ paths:
           type: string
           description: >-
             <span style="color:#FF5000;">DEPRECATED</span>. This field is
-            deprecated and will be removed on 26 November 2026.<br>
+            deprecated and will be removed on 8 December 2026.<br>
             The name of the ultimate beneficiary if different.
           deprecated: true
           minLength: 1
@@ -13423,7 +13423,7 @@ paths:
       description: >-
         <p style="border-width:3px; border-style:solid; border-color:#FF5000; padding: 1em;">
         Deprecation Notice: Request field <strong>ultimate_beneficiary_name</strong> is deprecated and should no longer be used.
-        It will be removed on 26 November 2026<br></p><br>
+        It will be removed on 8 December 2026<br></p><br>
 
         Validates the details of a new payment without creating a
         record of the payment. On success, returns an object containing
@@ -13635,7 +13635,7 @@ paths:
           type: string
           description: >-
             <span style="color:#FF5000;">DEPRECATED</span>. This field is
-            deprecated and will be removed on 26 November 2026.<br>
+            deprecated and will be removed on 8 December 2026.<br>
             The name of the ultimate beneficiary if different.
           deprecated: true
           minLength: 1
