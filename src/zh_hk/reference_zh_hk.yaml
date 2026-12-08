@@ -4153,7 +4153,7 @@ paths:
           type: string
           description: >-
             <span style="color:#FF5000;">已棄用</span>。此欄位已棄用，將於
-            2026年12月8日移除<br>
+            2027年1月12日移除<br>
             收款人的電子郵件地址。
           deprecated: true
         - name: beneficiary_address
@@ -4351,7 +4351,7 @@ paths:
           type: string
           description: >-
             <span style="color:#FF5000;">已棄用</span>。此欄位已棄用，將於
-            2026年12月8日移除<br>
+            2027年1月12日移除<br>
             收款人業務性質。
           deprecated: true
         - name: company_website
@@ -4823,7 +4823,7 @@ paths:
           type: string
           description: >-
             <span style="color:#FF5000;">已棄用</span>。此欄位已棄用，將於
-            2026年12月8日移除<br>
+            2027年1月12日移除<br>
             電子郵件地址
           deprecated: true
         - name: beneficiary_address
@@ -5020,7 +5020,7 @@ paths:
           type: string
           description: >-
             <span style="color:#FF5000;">已棄用</span>。此欄位已棄用，將於
-            2026年12月8日移除<br>
+            2027年1月12日移除<br>
             收款人業務性質。
           deprecated: true
         - name: company_website
@@ -9811,7 +9811,7 @@ paths:
           type: string
           description: >-
             <span style="color:#FF5000;">已棄用</span>。此欄位已棄用，將於
-            2026年12月8日移除<br>
+            2027年1月12日移除<br>
             如果不同，則為最終收款人的姓名。
           deprecated: true
         - name: purpose_code
@@ -10810,7 +10810,7 @@ paths:
           type: string
           description: >-
             <span style="color:#FF5000;">已棄用</span>。此欄位已棄用，將於
-            2026年12月8日移除<br>
+            2027年1月12日移除<br>
             如果不同，則為最終收款人的姓名。
           deprecated: true
         - name: purpose_code
@@ -12690,7 +12690,7 @@ paths:
           type: string
           description: >-
             <span style="color:#FF5000;">已棄用</span>。此欄位已棄用，將於
-            2026年12月8日移除<br>
+            2027年1月12日移除<br>
             如果不同，則為最終收款人的姓名。
           deprecated: true
         - name: purpose_code
