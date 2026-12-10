@@ -14553,6 +14553,7 @@ paths:
       summary: 获取付款日期
       description: >-
         针对给定货币，获取从指定 start_date 起两个月内的无效付款日期列表。付款日期是指 Currencycloud 执行付款的日期。有些日期无法付款，如银行关闭时。
+        同时提供 payment_type 和 bank_country，即可获取 Currencycloud 为您的账户处理该付款时所用路径的日期，包括允许在周末和银行假日付款的 24/7 通道。
       operationId: GetPaymentDates
       produces:
         - application/json
@@ -14573,6 +14574,27 @@ paths:
           type: string
           format: date
           description: 付款开始日期，默认为今天的日期。ISO 8601 格式 YYYY-MM-DD。
+        - name: payment_type
+          in: query
+          required: false
+          type: string
+          enum:
+            - regular
+            - priority
+          description: >-
+            日期所对应的付款类型：'priority'（通过 Swift 网络）或 'regular'（通过本地银行网络）。必须与 bank_country 一同提供。
+        - name: bank_country
+          in: query
+          required: false
+          type: string
+          format: iso3166-1-alpha-2
+          description: >-
+            收款人银行账户所在的国家/地区。两位字母 ISO 国家代码。必须与 payment_type 一同提供。
+        - name: on_behalf_of
+          in: query
+          required: false
+          type: string
+          description: 您所代表的子账户的联系人 UUID。
       responses:
         '200':
           description: 成功。
@@ -14601,6 +14623,26 @@ paths:
               category: start_date
               message: start_date 应为 ISO 8601 格式
               params: '{ "type" => "datetime" }'
+            - code: payment_type_not_in_range
+              category: payment_type
+              message: 'payment_type 应为以下之一：priority, regular'
+              params: '{ "range" => "priority, regular" }'
+            - code: payment_type_is_required
+              category: payment_type
+              message: payment_type 为必填
+              params: ''
+            - code: bank_country_is_in_invalid_format
+              category: bank_country
+              message: bank_country 不是有效的 ISO 3166-1 Alpha-2 国家代码
+              params: '{ "type" => "country_code" }'
+            - code: bank_country_is_required
+              category: bank_country
+              message: bank_country 为必填
+              params: ''
+            - code: on_behalf_of_is_not_valid_uuid
+              category: on_behalf_of
+              message: on_behalf_of 应为 UUID 格式
+              params: ''
           schema:
             $ref: '#/definitions/GetPaymentDatesError'
           headers:

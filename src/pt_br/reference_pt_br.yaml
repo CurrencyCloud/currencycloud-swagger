@@ -14705,6 +14705,7 @@ paths:
       summary: Consultar Datas de Pagamento
       description: >-
         Obtém uma lista de datas de pagamento não válidas para uma determinada moeda, abrangendo um período de dois meses a partir da start\_date especificada. Uma data de pagamento é quando um pagamento será executado pela Currencycloud. Os pagamentos não podem ser feitos em alguns dias, como, por exemplo, quando os bancos estão fechados.
+        Informe payment_type junto com bank_country para obter as datas da rota que a Currencycloud usaria para esse pagamento a partir da sua conta, incluindo trilhos 24/7 nos quais fins de semana e feriados bancários são datas de pagamento válidas.
       operationId: GetPaymentDates
       produces:
         - application/json
@@ -14725,6 +14726,27 @@ paths:
           type: string
           format: date
           description: "Data de início do pagamento, o padrão é a data de hoje. Formato ISO 8601 AAAA-MM-DD."
+        - name: payment_type
+          in: query
+          required: false
+          type: string
+          enum:
+            - regular
+            - priority
+          description: >-
+            Tipo de pagamento ao qual as datas se referem: 'priority', feito pela rede Swift, ou 'regular', feito pela rede bancária local. Deve ser informado junto com bank_country.
+        - name: bank_country
+          in: query
+          required: false
+          type: string
+          format: iso3166-1-alpha-2
+          description: >-
+            País em que a conta bancária do beneficiário é mantida. Código de país ISO de duas letras. Deve ser informado junto com payment_type.
+        - name: on_behalf_of
+          in: query
+          required: false
+          type: string
+          description: UUID do contato da subconta em nome da qual você está agindo.
       responses:
         '200':
           description: Sucesso.
@@ -14753,6 +14775,26 @@ paths:
               category: "start_date"
               message: "start_date deve estar no formato ISO 8601"
               params: '{ "type" => "datetime" }'
+            - code: payment_type_not_in_range
+              category: payment_type
+              message: 'payment_type deve estar no intervalo: priority, regular'
+              params: '{ "range" => "priority, regular" }'
+            - code: payment_type_is_required
+              category: payment_type
+              message: payment_type é obrigatório
+              params: ''
+            - code: bank_country_is_in_invalid_format
+              category: bank_country
+              message: bank_country não é um código de país ISO 3166-1 Alpha-2 válido
+              params: '{ "type" => "country_code" }'
+            - code: bank_country_is_required
+              category: bank_country
+              message: bank_country é obrigatório
+              params: ''
+            - code: on_behalf_of_is_not_valid_uuid
+              category: on_behalf_of
+              message: on_behalf_of deve estar no formato UUID
+              params: ''
           schema:
             $ref: '\#/definitions/GetPaymentDatesError'
           headers:

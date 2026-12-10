@@ -15583,6 +15583,8 @@ paths:
       description: >-
         Gets a list of invalid payment dates for a given currency covering a two months period from the start_date specified. A payment date
         is when a payment will be executed by Currencycloud. Payments cannot be made on some days, for example when banks are closed.
+        Supply payment_type together with bank_country to get the dates for the route Currencycloud would use for that
+        payment from your account, including 24/7 rails on which weekends and bank holidays are valid payment dates.
       operationId: GetPaymentDates
       produces:
         - application/json
@@ -15606,6 +15608,29 @@ paths:
           type: string
           format: date
           description: Payment start date, defaults to today's date. ISO 8601 format YYYY-MM-DD.
+        - name: payment_type
+          in: query
+          required: false
+          type: string
+          enum:
+            - regular
+            - priority
+          description: >-
+            Type of payment the dates are for: 'priority', made using the Swift network, or 'regular', made using the
+            local bank network. Must be supplied together with bank_country.
+        - name: bank_country
+          in: query
+          required: false
+          type: string
+          format: iso3166-1-alpha-2
+          description: >-
+            Country in which the beneficiary's bank account is held. Two-letter ISO country code. Must be supplied
+            together with payment_type.
+        - name: on_behalf_of
+          in: query
+          required: false
+          type: string
+          description: A contact UUID for the sub-account you're acting on behalf of.
       responses:
         '200':
           description: Success.
@@ -15634,6 +15659,26 @@ paths:
               category: start_date
               message: start_date should be in ISO 8601 format
               params: '{ "type" => "datetime" }'
+            - code: payment_type_not_in_range
+              category: payment_type
+              message: 'payment_type should be in range: priority, regular'
+              params: '{ "range" => "priority, regular" }'
+            - code: payment_type_is_required
+              category: payment_type
+              message: payment_type is required
+              params: ''
+            - code: bank_country_is_in_invalid_format
+              category: bank_country
+              message: bank_country is not a valid ISO 3166-1 Alpha-2 country code
+              params: '{ "type" => "country_code" }'
+            - code: bank_country_is_required
+              category: bank_country
+              message: bank_country is required
+              params: ''
+            - code: on_behalf_of_is_not_valid_uuid
+              category: on_behalf_of
+              message: on_behalf_of should be in UUID format
+              params: ''
           schema:
             $ref: '#/definitions/GetPaymentDatesError'
           headers:
