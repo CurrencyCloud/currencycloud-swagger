@@ -15669,8 +15669,8 @@ paths:
               params: ''
             - code: bank_country_is_in_invalid_format
               category: bank_country
-              message: bank_country is in invalid format
-              params: ''
+              message: bank_country is not a valid ISO 3166-1 Alpha-2 country code
+              params: '{ "type" => "country_code" }'
             - code: bank_country_is_required
               category: bank_country
               message: bank_country is required

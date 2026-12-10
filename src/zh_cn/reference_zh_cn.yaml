@@ -14633,8 +14633,8 @@ paths:
               params: ''
             - code: bank_country_is_in_invalid_format
               category: bank_country
-              message: bank_country 格式无效
-              params: ''
+              message: bank_country 不是有效的 ISO 3166-1 Alpha-2 国家代码
+              params: '{ "type" => "country_code" }'
             - code: bank_country_is_required
               category: bank_country
               message: bank_country 为必填

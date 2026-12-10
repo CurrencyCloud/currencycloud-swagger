@@ -14636,8 +14636,8 @@ paths:
               params: ''
             - code: bank_country_is_in_invalid_format
               category: bank_country
-              message: bank_country 格式無效
-              params: ''
+              message: bank_country 不是有效的 ISO 3166-1 Alpha-2 國家代碼
+              params: '{ "type" => "country_code" }'
             - code: bank_country_is_required
               category: bank_country
               message: bank_country 為必填
